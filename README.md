@@ -1,6 +1,6 @@
-# Hi, my name's Ariel! 🖖🏾
+# Ariel Díaz 🖖🏾
 
-🧙🏾‍♂️ Software Engineer with 12+ years of experience architecting enterprise-grade systems. Specialist in HealthTech, focusing on high-integrity data migrations and high-performance applications using PostgreSQL, Go, TypeScript, Node.js, and React.js as my main stack. Passionate about clean code, system design, and database optimization to translate complex back-end logic into intuitive front-end experiences.
+🧙🏾‍♂️ Software Engineer with 12+ years of experience building enterprise systems. Specialist in HealthTech, expert in high-integrity data migrations and high-performance Web applications. Passionate about clean code, system design, and database optimization to translate complex back-end logic into intuitive front-end experiences.
 
 ⚡️ Whether I'm refactoring a legacy codebase or engineering a new application from scratch, I focus on building scalable solutions that meet specific client needs while optimizing for long-term performance/reliability.
 
