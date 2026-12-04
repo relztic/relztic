@@ -6,7 +6,7 @@
 
 🤖 I believe LLMs are reshaping the future of software development, but a sophisticated prediction model cannot replace the judgment of a human being. We will always be held accountable for AI-generated code.
 
-🌱 When I'm not in front of a screen, I love to take care of my 5 cats and Jack (Golden Retriever), water my plants, bake delicious desserts (ask for my coconut flan recipe), play tennis, learn photography, play drums/piano, and restore my BMW E92 M3.
+🌱 When I'm not in front of a screen, I love to take care of my 5 cats and Jack (Golden Retriever), water my plants, bake delicious desserts (ask for my coconut flan recipe), play tennis, learn photography, rock the drums, and restore my BMW E92 M3.
 
 ☎️ I'm always open to discussing new challenges and potential opportunities.
 
